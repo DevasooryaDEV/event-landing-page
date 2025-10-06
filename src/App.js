@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
-
+import React from "react";
+import Header from "./components/header";
+import Footer from "./components/footer";
+import EventDetails from "./components/event_details";
+import CallToAction from "./components/calltoaction";
+import Schedule from "./components/schedule";
+import Speakers from "./components/speakers";
+import "./App.css";
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+    <h1>Event Landing Page</h1>
+    <Header/>
+    <Footer/>
+    <EventDetails/>
+    <CallToAction/>
+    <Speakers/>
+    <Schedule/>
+    </>
   );
 }
 
-export default App;
+export default App; 
